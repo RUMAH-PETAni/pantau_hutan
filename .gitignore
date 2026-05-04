@@ -21,14 +21,14 @@ env/
 pip-log.txt
 
 # Spatial Data & Uploads (Ignore large data files)
-data/*.gpkg
-data/*.tif
-data/*.csv
-data/temp_*.csv
-backend/data/*.gpkg
-backend/data/*.tif
-backend/data/*.csv
-backend/data/temp_*.csv
+# data/*.gpkg
+# data/*.tif
+# data/*.csv
+# data/temp_*.csv
+# backend/data/*.gpkg
+# backend/data/*.tif
+# backend/data/*.csv
+# backend/data/temp_*.csv
 
 # OS & Temp
 .DS_Store

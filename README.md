@@ -1,4 +1,4 @@
-# 🌲 Pantau Hutan: KPH Guard Priority Alert System
+# 🌲 Pantau Hutan: Priority Alert System
 
 **Pantau Hutan** adalah sistem informasi geografis berbasis web yang dirancang khusus untuk Kesatuan Pengelolaan Hutan (KPH) guna memprioritaskan penanganan alert deforestasi (seperti dari Global Forest Watch/GLAD). Sistem ini secara otomatis menganalisis, memperkaya, dan mengklasifikasikan titik alert berdasarkan status legalitas, aksesibilitas lapangan, dan konsentrasi kerusakan, membantu tim patroli dalam merencanakan operasi lapangan yang efektif.
 
