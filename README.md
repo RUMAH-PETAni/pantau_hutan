@@ -91,12 +91,16 @@ C:\Prioritisasi_Alert\
    ```bash
    cd backend
    ```
-2. Pastikan file referensi berikut ada di dalam folder `backend/data/`:
+2. Install requirements (jika belum):
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Pastikan file referensi berikut ada di dalam folder `backend/data/`:
    * `kawasan_hutan_kph.gpkg`
    * `izin_konsesi.gpkg`
    * `jaringan_jalan.gpkg`
    * `srtm_elevasi.tif`
-3. Jalankan server FastAPI:
+4. Jalankan server FastAPI:
    ```bash
    python main.py
    ```
@@ -125,4 +129,3 @@ C:\Prioritisasi_Alert\
 
 ## 📄 Lisensi
 Sistem ini dikembangkan khusus untuk mendukung operasi pelindungan hutan tingkat KPH.
-# pantau_hutan

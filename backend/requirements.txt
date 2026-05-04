@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+geopandas
+rasterio
+jenkspy
+scikit-learn
+aiosqlite
+python-multipart
+pandas
+shapely
+scipy
+fiona
